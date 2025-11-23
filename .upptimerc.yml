@@ -1,0 +1,21 @@
+owner: your-github-username
+repo: your-repo-name
+
+sites:
+  - name: Roblox Game
+    url: https://www.roblox.com/games/<YOUR-GAME-ID>/
+
+assignees:
+  - your-github-username
+
+status-website:
+  cname: ""
+  logoUrl: ""
+  introTitle: "Connecticut State RP — Status Page"
+  introMessage: "Live status for servers, outages, and maintenance."
+  navbar:
+    - title: Status
+      href: /
+
+skipDescriptionUpdate: false
+skipTopicsUpdate: false
